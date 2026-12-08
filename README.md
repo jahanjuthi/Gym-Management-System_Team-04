@@ -66,24 +66,18 @@ We also aim to include additional features to make the system more useful-
 
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
-## Member Responsibility:
 
-Jinnat Jahan Juthi       - 2633619042 -
+### Team Members & Responsibilities
 
-Sanjida Rahman Barsha    - 2631266042 -
-
-Zara Mamnoon             - 2633348642 -
-
-Jannati Anisha Bonna     - 2633012642 -
-
-Elma Shahrin Khan        - 2631487042 -
-
-S.M. Nahiyan Rahman Akib - 2622457042 - 
+| **Name** | **Student ID** | **Module** |
+|:---|:---:|:---|
+| Jinnat Jahan Juthi | 2633619042 | |
+| Sanjida Rahman Barsha | 2631266042 | |
+| Zara Mamnoon | 2633348642 | |
+| Jannati Anisha Bonna | 2633012642 | |
+| Elma Shahrin Khan | 2631487042 | |
+| S. M. Nahiyan Rahman Akib | 2622457042 | |
 
 ## Project Goal:
 
 Our goal is to demonstrate how fundamental C programming concepts can be used to develop a practical management system that combines gym administration with basic fitness assistance.
-
-## Smart Gym Management System — Team 04:
-
-Built with C programming and teamwork.
