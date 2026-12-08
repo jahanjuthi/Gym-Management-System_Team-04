@@ -2,9 +2,11 @@
 Our project aims to transform traditional gym management into a smarter, simpler, and more organized experience through a C-based system that brings essential gym operations together in one place.
 
 --Smart Gym Management System:
+
 Making Gym Operations Smarter, Simpler, and More Organized.
 
 --About the Project:
+
 Our project aims to transform traditional gym management into a smarter, simpler, and more organized experience through a C-based system.
 
 The Smart Gym Management System is designed to bring essential gym operations together in one place. It helps manage members, payments, trainers, workout schedules, and attendance while introducing useful fitness-related features.
@@ -48,6 +50,7 @@ Our goal is to make gym management easier for both gym administrators and member
 * Navigate through different modules
 
 --Smart Fitness Features:
+
 We also aim to include additional features to make the system more useful-
 
 * Smart BMI Calculator: Calculate BMI using height and weight and display the corresponding category.
@@ -56,11 +59,13 @@ We also aim to include additional features to make the system more useful-
 * Gym Feedback: Allow members to share feedback about gym services.
 
 --Technologies Used:
+
 * Programming Language: C
 * IDE: Code::Blocks / Visual Studio Code
 * Concepts: Functions, Arrays, Structures, Loops, Conditional Statements, and File Handling.
 
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
+
 Member Responsibility:
 
 Jinnat Jahan Juthi       - 2633619042 -
@@ -76,7 +81,9 @@ Elma Shahrin Khan        - 2631487042 -
 S.M. Nahiyan Rahman Akib - 2622457042 - 
 
 --Project Goal:
+
 Our goal is to demonstrate how fundamental C programming concepts can be used to develop a practical management system that combines gym administration with basic fitness assistance.
 
 Smart Gym Management System — Team 04:
+
 Built with C programming and teamwork.
