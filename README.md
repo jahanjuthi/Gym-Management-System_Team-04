@@ -58,7 +58,7 @@ We also aim to include additional features to make the system more useful-
 * Automatic Payment Calculator: Calculate final payments after applying discounts.
 * Gym Feedback: Allow members to share feedback about gym services.
 
-###### Technologies Used:
+## Technologies Used:
 
 * Programming Language: C
 * IDE: Code::Blocks / Visual Studio Code
@@ -80,7 +80,7 @@ Elma Shahrin Khan        - 2631487042 -
 
 S.M. Nahiyan Rahman Akib - 2622457042 - 
 
-###### Project Goal:
+## Project Goal:
 
 Our goal is to demonstrate how fundamental C programming concepts can be used to develop a practical management system that combines gym administration with basic fitness assistance.
 
