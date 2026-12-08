@@ -1,11 +1,11 @@
 # Gym-Management-System_Team-04
 Our project aims to transform traditional gym management into a smarter, simpler, and more organized experience through a C-based system that brings essential gym operations together in one place.
 
---Smart Gym Management System:
+## Smart Gym Management System:
 
 Making Gym Operations Smarter, Simpler, and More Organized.
 
---About the Project:
+### About the Project:
 
 Our project aims to transform traditional gym management into a smarter, simpler, and more organized experience through a C-based system.
 
@@ -13,7 +13,7 @@ The Smart Gym Management System is designed to bring essential gym operations to
 
 Our goal is to make gym management easier for both gym administrators and members.
 
---Key Features:
+#### Key Features:
 
 1. Member Registration
 * Register new gym members
@@ -49,7 +49,7 @@ Our goal is to make gym management easier for both gym administrators and member
 * Display member information
 * Navigate through different modules
 
---Smart Fitness Features:
+##### Smart Fitness Features:
 
 We also aim to include additional features to make the system more useful-
 
@@ -58,7 +58,7 @@ We also aim to include additional features to make the system more useful-
 * Automatic Payment Calculator: Calculate final payments after applying discounts.
 * Gym Feedback: Allow members to share feedback about gym services.
 
---Technologies Used:
+###### Technologies Used:
 
 * Programming Language: C
 * IDE: Code::Blocks / Visual Studio Code
@@ -66,7 +66,7 @@ We also aim to include additional features to make the system more useful-
 
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
-Member Responsibility:
+## Member Responsibility:
 
 Jinnat Jahan Juthi       - 2633619042 -
 
@@ -80,10 +80,10 @@ Elma Shahrin Khan        - 2631487042 -
 
 S.M. Nahiyan Rahman Akib - 2622457042 - 
 
---Project Goal:
+###### Project Goal:
 
 Our goal is to demonstrate how fundamental C programming concepts can be used to develop a practical management system that combines gym administration with basic fitness assistance.
 
-Smart Gym Management System — Team 04:
+## Smart Gym Management System — Team 04:
 
 Built with C programming and teamwork.
